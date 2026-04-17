@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@heroui/navbar": "^2.2.14",
-    "next": "^15.3.3",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.56.4"
